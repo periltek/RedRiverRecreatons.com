@@ -1,5 +1,5 @@
 {
-    "generatedUtc": "2026-12-12T13:42:38.6154097Z",
+    "generatedUtc": "2026-12-12T14:05:08.1633315Z",
     "files": [
         "listing.html",
         "listings.html",
@@ -80,9 +80,6 @@
         "listings/zilpo-campground/index.html",
         "publications/events.december-calendar/content.json",
         "publications/events.december-calendar/index.html",
-        "publications/newsletter.test.publication/content.json",
-        "publications/newsletter.test.publication/draft.json",
-        "publications/newsletter.test.publication/index.html",
         "publications/newsletter.the.red/content.json",
         "publications/newsletter.the.red/draft.json",
         "publications/newsletter.the.red/index.html",
@@ -93,9 +90,6 @@
         "publications/events.december-calendar/images/hero.svg",
         "publications/events.december-calendar/scripts/red-bridge.js",
         "publications/events.december-calendar/styles/publication.css",
-        "publications/newsletter.test.publication/images/hero.svg",
-        "publications/newsletter.test.publication/scripts/red-bridge.js",
-        "publications/newsletter.test.publication/styles/publication.css",
         "publications/newsletter.the.red/images/hero.png",
         "publications/newsletter.the.red/scripts/red-bridge.js",
         "publications/newsletter.the.red/styles/publication.css",

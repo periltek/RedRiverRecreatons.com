@@ -1,27 +1,13 @@
 {
     "schemaVersion": 1,
-    "generatedUtc": "2026-12-12T13:42:33.4270102Z",
-    "manifestVersion": "2026.12.12.134159",
+    "generatedUtc": "2026-12-12T14:04:55.5428613Z",
+    "manifestVersion": "2026.12.12.140412",
     "appVersion": "1.0.0",
     "source": "ContentRoot/manifest.json",
     "packages": [
         {
-            "id": "newsletter.test.publication",
-            "version": 1,
-            "type": "html-publication",
-            "title": "Test publication",
-            "summary": "",
-            "layout": "feature",
-            "label": "Newsletter",
-            "entryPoint": "index.html",
-            "sizeBytes": 6161,
-            "sha256": "c53dd7c3ad092c5bfaf2c26d39db193ec02fb583b3c4a2bb69fc6fce1a09a8b8",
-            "updatedUtc": "2026-12-12T13:41:36.3079155Z",
-            "webPath": "publications/newsletter.test.publication/index.html"
-        },
-        {
             "id": "newsletter.the.red",
-            "version": 4,
+            "version": 6,
             "type": "html-publication",
             "title": "The Red",
             "summary": "A field guide to the Red River Gorge, built to be read before the signal drops.",
@@ -29,8 +15,8 @@
             "label": "Newsletter",
             "entryPoint": "index.html",
             "sizeBytes": 1818115,
-            "sha256": "9eeee1c7e6a95487e5f32ed6746c8d0b1e6640568d6d19133813e94e080ae287",
-            "updatedUtc": "2026-12-11T15:01:03.7101355Z",
+            "sha256": "f1e4d2941704d0660f2ac167d038e5fe3b5c10c3a27fe022d16fd2f6f4373024",
+            "updatedUtc": "2026-12-12T14:04:12.6654377Z",
             "webPath": "publications/newsletter.the.red/index.html"
         },
         {

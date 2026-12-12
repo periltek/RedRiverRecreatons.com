@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "updatedUtc": "2026-12-11T15:01:26.0859206Z",
+    "updatedUtc": "2026-12-12T13:42:38.4058670Z",
     "site": {
         "title": "The Red - Regional Platform",
         "eyebrow": "serving the Red River Gorge & Natural Bridge",
@@ -15,11 +15,44 @@
         "name": "Red River Gorge & Natural Bridge",
         "intro": "A sandstone gorge cut through eastern Kentucky, full of arches, ridgelines, and a small number of very good parking spaces.",
         "description": "The Red River Gorge sits inside the Daniel Boone National Forest, about an hour southeast of Lexington. Natural Bridge, Sky Bridge, and the Sheltowee Trace anchor a network of trails that run from quiet creek bottoms to exposed ridge walks. The communities around Slade, Stanton, and Pine Ridge keep the place fed, housed, and worth the drive. Come for the rock and the long views, and stay for the people who make a living out here.",
-        "fieldNote": "Conditions change faster than any page. Nada Tunnel can drop to one lane at dawn, seasonal restrooms lock until spring, and ice lingers on shaded rock. Check before you drive out.",
+        "fieldNote": "The Red River Gorge is one of the most celebrated outdoor recreation destinations in the eastern United States. Known for its extensive sandstone arch formations, world-class rock climbing, rugged hiking opportunities, scenic overlooks, and diverse ecosystems, the Gorge attracts adventurers ranging from casual day hikers to experienced backcountry explorers.\n\nLocated within the Daniel Boone National Forest, the region offers hundreds of miles of trails and access roads connecting natural landmarks, climbing routes, campgrounds, recreation areas, and gateway communities.",
         "seasonTitle": "Winter on the ridge",
         "seasonBody": "Short days, quiet trails, and clear light on the sandstone. The overlooks open up when the leaves are gone, parking gets easier, and a thermos tastes better at the end of a cold mile.",
         "image": "assets/img/contours.svg",
         "imageAlt": "Layered contour lines of the Red River Gorge",
+        "highlights": [
+            {
+                "name": "Natural Bridge",
+                "note": "The classic loop. Go early, before the midday crowd."
+            },
+            {
+                "name": "Sky Bridge",
+                "note": "A short arch walk with a big payoff. Wet rock on the descent."
+            },
+            {
+                "name": "Auxier Ridge Tr.",
+                "note": "Exposed and beautiful. Add a layer for the wind."
+            },
+            {
+                "name": "Muir Valley",
+                "note": "Climber-owned land. Sign the waiver, follow parking rules."
+            },
+            {
+                "name": "Nada Tunnel",
+                "note": "One lane, low light, no stopping inside."
+            },
+            {
+                "name": "Sheltowee Trace",
+                "note": "The long trail through it all, dependable in winter."
+            }
+        ],
+        "knowBefore": [
+            "Park only in marked pullouts. Shoulder parking gets ticketed and blocks emergency access.",
+            "Pack out everything, coffee cups and orange peels included. Winter decomposition is slow.",
+            "Cell service is patchy. Download what you need before the tunnel.",
+            "Ice and wet rock are the real hazard in winter. Traction and a turn-around plan matter more than mileage.",
+            "Muir Valley is private land. Waivers and rules apply at the gate."
+        ],
         "districts": [
             {
                 "name": "Natural Bridge",
@@ -119,39 +152,6 @@
                 "features": "Secondary gateway",
                 "bestFor": "Rural access routes"
             }
-        ],
-        "highlights": [
-            {
-                "name": "Natural Bridge",
-                "note": "The classic loop. Go early, before the midday crowd."
-            },
-            {
-                "name": "Sky Bridge",
-                "note": "A short arch walk with a big payoff. Wet rock on the descent."
-            },
-            {
-                "name": "Auxier Ridge Tr.",
-                "note": "Exposed and beautiful. Add a layer for the wind."
-            },
-            {
-                "name": "Muir Valley",
-                "note": "Climber-owned land. Sign the waiver, follow parking rules."
-            },
-            {
-                "name": "Nada Tunnel",
-                "note": "One lane, low light, no stopping inside."
-            },
-            {
-                "name": "Sheltowee Trace",
-                "note": "The long trail through it all, dependable in winter."
-            }
-        ],
-        "knowBefore": [
-            "Park only in marked pullouts. Shoulder parking gets ticketed and blocks emergency access.",
-            "Pack out everything, coffee cups and orange peels included. Winter decomposition is slow.",
-            "Cell service is patchy. Download what you need before the tunnel.",
-            "Ice and wet rock are the real hazard in winter. Traction and a turn-around plan matter more than mileage.",
-            "Muir Valley is private land. Waivers and rules apply at the gate."
         ]
     },
     "app": {
@@ -277,7 +277,7 @@
     "radio": {
         "enabled": true,
         "streamUrl": "https://github.com/periltek/RedRiverRecreations.com/raw/refs/heads/main/RedRadioStream.ogg",
-        "cacheToken": "20261211150126",
+        "cacheToken": "20261212134238",
         "title": "The Red Radio",
         "subtitle": "Red River Gorge",
         "artwork": "assets/img/radio/plate.svg",

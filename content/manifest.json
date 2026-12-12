@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "manifestVersion": "2026.12.11.150103",
+  "manifestVersion": "2026.12.12.134159",
   "minimumAppVersion": "1.0.0",
   "packages": [
     {
@@ -12,6 +12,18 @@
       "downloadUrl": "releases/events.december-calendar-v2.zip",
       "sizeBytes": 5862,
       "sha256": "990a224e6101ccb1b0e9e8f6e377110b1e31f43e32fdddc5350736219ab9a0fe",
+      "required": false,
+      "minimumAppVersion": "1.0.0"
+    },
+    {
+      "id": "newsletter.test.publication",
+      "version": 1,
+      "type": "html-publication",
+      "title": "Test publication",
+      "entryPoint": "index.html",
+      "downloadUrl": "releases/newsletter.test.publication-v1.zip",
+      "sizeBytes": 6161,
+      "sha256": "c53dd7c3ad092c5bfaf2c26d39db193ec02fb583b3c4a2bb69fc6fce1a09a8b8",
       "required": false,
       "minimumAppVersion": "1.0.0"
     },

@@ -1,0 +1,20 @@
+{
+  "packageId": "newsletter.test.publication",
+  "layout": "feature",
+  "title": "Test publication",
+  "kicker": "This is a test",
+  "summary": "",
+  "author": "Red Mobile Team",
+  "dateLabel": "December 12, 2026",
+  "accentHex": "#D8452F",
+  "footerNote": "The Red - Red River Gorge & Natural Bridge",
+  "includeAction": true,
+  "actionEyebrow": "In the app",
+  "actionTitle": "Open in The Red",
+  "actionBody": "",
+  "actionLabel": "Open",
+  "actionCommand": "openLocation",
+  "actionTarget": "natural_bridge",
+  "actionHref": "",
+  "body": "Open with a short paragraph that sets the scene.\n\n## A section heading\nA paragraph of body copy. Use **bold** for emphasis.\n\n- A bullet worth reading\n- Another bullet\n\n> A pull quote, or a note from the trail crew."
+}
